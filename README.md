@@ -12,9 +12,9 @@
 
 <p align="center">
   <a href="https://github.com/plowh/PrefetchAnalyzer">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=plowh&repo=PrefetchAnalyzer&theme=dark&layout=compact&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=plowh&repo=PrefetchAnalyzer&theme=dark&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff&description_lines_count=2" />
   </a>
-  <a href="https://github.com/plowh/Vaultify">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=plowh&repo=Vaultify&theme=dark&layout=compact&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff" />
+  <a href="https://github.com/plowh/dms-gpro-widget">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=plowh&repo=dms-gpro-widget&theme=dark&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff&description_lines_count=2" />
   </a>
 </p>
